@@ -1,0 +1,87 @@
+{
+    "subject": "Pensamento Crítico",
+    "backgrounds": [
+        { "key": "quizBackground_0", "file": "criticalThinkingDock" },
+        { "key": "quizBackground_2", "file": "criticalThinkingVineyards" },
+        { "key": "quizBackground_4", "file": "criticalThinkingTemple" },
+        { "key": "quizBackground_ClosedTreasure", "file": "criticalThinkingClosedTreasure" },
+        { "key": "quizBackground_OpenedTreasure", "file": "criticalThinkingTreasure" }
+    ],
+    "questions": [
+        {
+            "title": "Questão 1",
+            "context": "Você não pode criticar minha gestão ambiental, pois você mesmo não recicla o lixo na sua casa.",
+            "question": "Este argumento apresenta:",
+            "answer": [
+                "A) Falácia do espantalho.",
+                "B) Falácia do Ad Hominem (“você também”).",
+                "C) Falso Dilema.",
+                "D) Ladeira Escorregadia."
+            ],
+            "correctAnswerNumber": 1,
+            "correctAnswerText": "B) Falácia do Ad Hominem (“você também”). Ataca o comportamento do oponente para desviar do mérito do argumento."
+        },
+        {
+            "title": "Questão 2",
+            "question": "Qual pergunta socrática é mais eficaz para contestar um \"Falso Dilema\"?",
+            "answer": [
+                "A) \"Quem é a autoridade que disse isso?\"",
+                "B) \"Quais as evidências de que isso acontecerá?\"",
+                "C) \"Existem outras opções além dessas duas apresentadas?\"",
+                "D) \"Podemos focar na proposta em vez da pessoa?\""
+            ],
+            "correctAnswerNumber": 2,
+            "correctAnswerText": "C) \"Existem outras opções além dessas duas apresentadas?\". O falso dilema ignora alternativas intermediárias; a pergunta busca expandir as opções."
+        },
+        {
+            "title": "Questão 3",
+            "context": "\"Se permitirmos que os funcionários escolham seu horário de almoço, logo eles vão querer escolher seus salários e, em pouco tempo, ninguém mais trabalhará.\"",
+            "question": "Esta é uma:",
+            "answer": [
+                "A) Generalização Precipitada.",
+                "B) Ladeira Escorregadia.",
+                "C) Causa Falsa.",
+                "D) Apelo à Popularidade."
+            ],
+            "correctAnswerNumber": 1,
+            "correctAnswerText": "B) Ladeira Escorregadia. Assume uma cadeia de eventos catastróficos sem evidência de conexão necessária."
+        },
+        {
+            "title": "Questão 4",
+            "question": "Qual viés descreve a tendência humana de buscar informações que confirmem o que já acreditamos e ignorar o que nos contradiz?",
+            "answer": [
+                "A) Viés de Ancoragem.",
+                "B) Viés de Disponibilidade.",
+                "C) Viés de Confirmação.",
+                "D) Efeito de Enquadramento."
+            ],
+            "correctAnswerNumber": 2,
+            "correctAnswerText": "C. O viés de confirmação protege crenças pré-existentes da refutação"
+        },
+        {
+            "title": "Questão 5",
+            "question": "Qual prática reduz a carga cognitiva e torna as lacunas lógicas de um argumento visíveis?",
+            "answer": [
+                "A) Meditação Mindfulness.",
+                "B) Escuta Ativa.",
+                "C) Mapa mental de argumentos.",
+                "D) Debate Informal."
+            ],
+            "correctAnswerNumber": 2,
+            "correctAnswerText": "C. Diagramas visuais facilitam a análise de estruturas complexas."
+        },
+        {
+            "title": "Questão 6",
+            "context": "Um cientista observa que todos os mamíferos marinhos estudados até agora possuem uma camada de gordura para isolamento térmico e conclui que, provavelmente, todos os mamíferos marinhos ainda não descobertos também a possuem.",
+            "question": "Este é um exemplo de:",
+            "answer": [
+                "A) Dedução necessária.",
+                "B) Raciocínio abdutivo.",
+                "C) Indução probabilística.",
+                "D) Falácia de afirmação do consequente."
+            ],
+            "correctAnswerNumber": 2,
+            "correctAnswerText": "C. A indução parte de casos observados para generalizações probabilísticas."
+        }
+    ]
+}

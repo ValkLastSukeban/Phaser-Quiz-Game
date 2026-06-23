@@ -1,0 +1,77 @@
+{
+    "subject": "Quiz de Competências e Desafios da Educação Moderna",
+    "backgrounds": [
+        { "key": "quizBackground_0", "file": "modernEducationDock1" },
+        { "key": "quizBackground_1", "file": "modernEducationDock2" },
+        { "key": "quizBackground_2", "file": "modernEducationFarm1" },
+        { "key": "quizBackground_3", "file": "modernEducationFarm2" },
+        { "key": "quizBackground_4", "file": "modernEducationTemple" },
+        { "key": "quizBackground_ClosedTreasure", "file": "modernEducationClosedTreasure" },
+        { "key": "quizBackground_OpenedTreasure", "file": "modernEducationTreasure" }
+    ],
+    "questions": [
+        {
+            "title": "Questão 1: Ética Digital e Privacidade",
+            "context": "Situação: Você é o professor da turma e descobre um app incrível e gratuito para criar mapas mentais. Pede que todos os alunos do 7º ano criem contas nele usando seus e-mails pessoais. No dia da atividade, aproveita para tirar fotos da turma realizando a tarefa e compartilha em sua rede social pessoal, marcando o perfil oficial da escola.",
+            "question": "Quais competências esta situação exige?",
+            "answer": [
+                "● (A) Pensamento Crítico e Curadoria de Softwares Educativos.",
+                "● (B) Letramento Digital e Ética na Proteção de Dados (LGPD).",
+                "● (C) Colaboração Online e Engajamento Comunitário.",
+                "● (D) Domínio Tecnológico e Visibilidade Institucional."
+            ],
+            "correctAnswerNumber": "1",
+            "correctAnswerText": "B) Letramento Digital e Ética na Proteção de Dados (LGPD)."
+        },
+        {
+            "title": "Questão 2",
+            "context": "Situação: Você preparou uma excelente videoaula para o modelo híbrido, com recursos visuais dinâmicos e uma trilha sonora envolvente, mas esqueceu que tem um aluno surdo na turma.",
+            "question": "Qual habilidade/competência pedagógica precisa ser priorizada?",
+            "answer": [
+                "● (A) Pensamento sistêmico e literacia tecnológica.",
+                "● (B) Domínio técnico de softwares de edição de vídeo e áudio.",
+                "● (C) Gestão de tempo e produtividade no ensino remoto",
+                "● (D) Empatia e Relacionamento Interpessoal com a comunidade escolar."
+            ],
+            "correctAnswerNumber": "0",
+            "correctAnswerText": "A) Pensamento sistêmico e literacia tecnológica."
+        },
+        {
+            "title": "Questão 3",
+            "context": "Situação: Você é o gestor da unidade e um dos professores da sua equipe entrou em um embate ideológico/político acalorado com pais de alunos dentro do grupo de WhatsApp oficial da turma.",
+            "question": "Qual competência de liderança é prioritária para a resolução deste cenário?",
+            "answer": [
+                "● (A) Autoridade Hierárquica e Aplicação de Medidas Disciplinares.",
+                "● (B) Habilidades de Argumentação e Defesa de Pontos de Vista.",
+                "● (C) Mediação de Conflitos e Gestão da Comunicação Institucional.",
+                "● (D) Diplomacia e Neutralidade Política em Ambientes Privados."
+            ],
+            "correctAnswerNumber": "2",
+            "correctAnswerText": "C) Mediação de Conflitos e Gestão da Comunicação Institucional."
+        },
+        {
+            "title": "Questão 4",
+            "question": "Qual é o efeito da plataformização da educação que mais atrapalha o desenvolvimento da literacia tecnológica pelos professores?",
+            "answer": [
+                "A) Dados sensíveis de milhões de estudantes e professores usados comercialmente",
+                "B) Os impactos negativos do uso excessivo de tecnologia na infância são ignorados",
+                "C) Substituição da aula dialogada por scripts e conteúdos pré-formatados",
+                "D) Trabalho via WhatsApp e preenchimento de várias plataformas fora do horário letivo."
+            ],
+            "correctAnswerNumber": "3",
+            "correctAnswerText": "D) Trabalho via WhatsApp e preenchimento de várias plataformas fora do horário letivo."
+        },
+        {
+            "title": "Questão 5",
+            "question": "Considerando o contexto educacional, por que a atualização da NR-1 sobre riscos psicossociais é relevante para profissionais da educação básica e superior?",
+            "answer": [
+                "A) A norma se aplica exclusivamente ao setor industrial e não afeta instituições de ensino.",
+                "B) Porque instituições de ensino também devem identificar e gerenciar riscos psicossociais de seus profissionais.",
+                "C) Porque a norma exige que as escolas ofereçam assistência psicológica aos alunos.",
+                "D) Porque a fiscalização não atinge o setor público de educação."
+            ],
+            "correctAnswerNumber": "0",
+            "correctAnswerText": "A) A norma se aplica exclusivamente ao setor industrial e não afeta instituições de ensino."
+        }
+    ]
+}

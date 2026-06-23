@@ -1,0 +1,87 @@
+{
+    "subject": "Literacia Tecnológica",
+    "backgrounds": [
+        { "key": "quizBackground_0", "file": "technologyLiteracyDock" },
+        { "key": "quizBackground_2", "file": "technologyLiteracyTree" },
+        { "key": "quizBackground_4", "file": "technologyLiteracyTemple" },
+        { "key": "quizBackground_ClosedTreasure", "file": "technologyLiteracyClosedTreasure" },
+        { "key": "quizBackground_OpenedTreasure", "file": "technologyLiteracyTreasure" }
+    ],
+    "questions": [
+        {
+            "title": "Questão 1",
+            "context": "O dilema da educação: muitos olhos nas telas e pouco tempo para se desenvolver na cidadania e no uso responsável das mesmas telas. ",
+            "question": "Qual habilidade da competência “literacia tecnológica” pode ser a luz no fim do túnel?",
+            "answer": [
+                "A) Compreender os tipos de tecnologias digitais, como funcionam e usam dados - literacia crítica.",
+                "B) Regulamentação do tempo de tela e direito à desconexão - gerenciamento do estresse.",
+                "C) Capacitação focada em didática e liberdade de escolha - desenvolver literacia técnica. ",
+                "D) Compreender os mecanismos de fixação de atenção - Gerenciamento de tempo."
+            ],
+            "correctAnswerNumber": 0,
+            "correctAnswerText": "A) Compreender os tipos de tecnologias digitais, como funcionam e usam dados - literacia crítica."
+        },
+        {
+            "title": "Questão 2",
+            "question": "Em fóruns de discussão docente (como o Reddit), qual é a principal utilidade que os professores esperam da Inteligência Artificial (IA)?",
+            "answer": [
+                "A) Que ela crie planos de aula criativos e dinâmicas de grupo.",
+                "B) Que ela substitua a explicação de conteúdos complexos.",
+                "C) Que ela atue como um \"eliminador de papelada\" e burocracia administrativa.",
+                "D) Que ela vigie o comportamento dos alunos durante as provas."
+            ],
+            "correctAnswerNumber": 2,
+            "correctAnswerText": "C) Que ela atue como um \"eliminador de papelada\" e burocracia administrativa."
+        },
+        {
+            "title": "Questão 3",
+            "question": "Qual fenômeno psicológico tem sido relatado por docentes devido à invasão da vida privada por grupos de WhatsApp e cobrança ininterrupta por metas digitais?",
+            "answer": [
+                "A) Gamificação do trabalho.",
+                "B) Tecnoestresse e exaustão mental.",
+                "C) Literacia digital avançada.",
+                "D) Entusiasmo tecnológico."
+            ],
+            "correctAnswerNumber": 1,
+            "correctAnswerText": "B) Tecnoestresse e exaustão mental."
+        },
+        {
+            "title": "Questão 4",
+            "question": "Qual é o principal impacto negativo do uso não mediado de telas em sala de aula, segundo dados do PISA 2022?",
+            "answer": [
+                "A) Melhora na capacidade de multitarefa dos estudantes.",
+                "B) Prejuízo no foco, na concentração e, consequentemente, na aprendizagem.",
+                "C) Aumento da velocidade de leitura digital.",
+                "D) Redução do bullying escolar."
+            ],
+            "correctAnswerNumber": 1,
+            "correctAnswerText": "B) Prejuízo no foco, na concentração e, consequentemente, na aprendizagem."
+        },
+        {
+            "title": "Questão 5",
+            "context": "O uso mais alarmante por parte de alunos não é o plágio, mas a criação de conteúdos falsos para humilhar colegas e professores. Levantamento SaferNet (Fevereiro/2026): Um estudo revelou que 173 mulheres (alunas e professoras) foram vítimas de deepfakes sexuais em escolas brasileiras de 10 estados diferentes.",
+            "question": "Quais são as plataformas mais utilizadas por menores de idade e que são um terreno fértil para comportamentos criminosos e violentos:",
+            "answer": [
+                "A) Discord, roblox e telegram",
+                "B) Roblox, instagram e facebook",
+                "C) Telegram, reddit e tiktok",
+                "D) Tiktok, discord e facebook"
+            ],
+            "correctAnswerNumber": 2,
+            "correctAnswerText": "A) Discord, roblox e telegram."
+        },
+        {
+            "title": "Questão 6",
+            "context": "\"Terceirização\" do Pensamento. Fraude no Ensino Superior (Junho/2025): Um caso emblemático de um estudante que admitiu ter escrito 80% de toda a sua graduação usando IA, levantando um debate sobre a validade dos diplomas atuais. Na opinião do professor do Departamento de Ciências Humanas da FAAC/UNESP, Danilo Rothberg, Doutor em Sociologia da Comunicação, as críticas não deveriam ser sobre o uso, mas como usar.",
+            "question": "Qual uso preserva o esforço cognitivo do aluno?",
+            "answer": [
+                "A) solicitar para a IA propor um roteiro de redação",
+                "B) solicitar a tradução de um arquivo ou trecho",
+                "C) pedir o desenho de um esquema",
+                "D) pedir para a IA responder perguntas apenas com outras perguntas"
+            ],
+            "correctAnswerNumber": 3,
+            "correctAnswerText": "D) pedir para a IA responder perguntas apenas com outras perguntas."
+        }
+    ]
+}

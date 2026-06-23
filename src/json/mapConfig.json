@@ -1,0 +1,41 @@
+{
+    "oceanBackground": "ocean",
+    "shipStartPosition": [0.5, 0.8],
+    "stepDuration": 500,
+    "islandLayout": {
+        "type": "grid",
+        "columns": 3,
+        "rows": 3,
+        "marginX": 0.025,
+        "marginTop": 0.025,
+        "marginBottom": 0.3,
+        "baseScale": 1
+    },
+    "islands": [
+        {
+            "name": "Comunicação",
+            "spriteKey": "island_3",
+            "quizFile": "communication.json"
+        },
+        {
+            "name": "Pensamento Crítico",
+            "spriteKey": "island_2",
+            "quizFile": "criticalThinking.json"
+        },
+        {
+            "name": "Negociação",
+            "spriteKey": "island_0",
+            "quizFile": "negotiation.json"
+        },
+        {
+            "name": "Literacia Tec. Hospital",
+            "spriteKey": "island_1",
+            "quizFile": "technologyLiteracyHospital.json"
+        },
+        {
+            "name": "Linguagem Corporal",
+            "spriteKey": "island_3",
+            "quizFile": "nonVerbalCommunication.json"
+        }
+    ]
+}
